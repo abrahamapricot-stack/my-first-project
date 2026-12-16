@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="icon" href="logo.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .menu {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      padding: 0 16px;
+      height: 56px;
+      background: #121a4d;
+    }
+    .menu a {
+      color: #d1d9e0;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 12px;
+      border-radius: 6px;
+    }
+    .menu a:hover {
+      background: #393f47;
+      color: #fff;
+    }
+    .menu form {
+      display: flex;
+      gap: 4px;
+      margin-left: 8px;
+    }
+    .menu input[type="search"] {
+      background: transparent;
+      color: #fff;
+      border: 1px solid #d1d9e0;
+      border-radius: 6px;
+      padding: 4px 8px;
+    }
+    section {
+      padding: 24px 16px;
+    }
+    #home {
+      padding: 0;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="collection.html">Collection</a>
+    <a href="contact.html">Contact</a>
+    <form action="https://www.google.com/search" method="GET" role="search">
+      <input type="hidden" name="as_sitesearch" value="my-first-project.abraham-apricot.workers.dev">
+      <input type="search" name="q" placeholder="Search..." aria-label="Search site content" required>
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <section id="home">
+    <img src="store.png" alt="Store">
+  </section>
+</body>
+</html>
