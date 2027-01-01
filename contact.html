@@ -122,6 +122,50 @@
     </form>
   </section>
 </body>
-  
+  <div class="menu">
+  <button class="hamburger" onclick="document.querySelector('.menu-links').classList.toggle('open')">☰</button>
+  <div class="menu-links">
+    <a href="index.html">Home</a>
+    <a href="collection.html">Collection</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <style>
+    .hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  margin-left: auto;
+}
+.menu-links {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+@media (max-width: 700px) {
+  .hamburger {
+    display: block;
+  }
+  .menu-links {
+    display: none;
+    position: absolute;
+    top: 56px;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    background: #121a4d;
+    padding: 8px 16px;
+  }
+  .menu-links.open {
+    display: flex;
+  }
+  .menu {
+    position: relative;
+  }
+}
+  </style>
 </body>
 </html>
