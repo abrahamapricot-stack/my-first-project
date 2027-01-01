@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact</title>
+  <title>Clothes Hero</title>
   <link rel="icon" href="logo.png">
   <style>
     body {
@@ -43,6 +43,41 @@
       border-radius: 6px;
       padding: 4px 8px;
     }
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 24px;
+      cursor: pointer;
+      margin-left: auto;
+    }
+    .menu-links {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+    @media (max-width: 700px) {
+      .hamburger {
+        display: block;
+      }
+      .menu-links {
+        display: none;
+        position: absolute;
+        top: 56px;
+        right: 0;
+        left: 0;
+        flex-direction: column;
+        background: #121a4d;
+        padding: 8px 16px;
+      }
+      .menu-links.open {
+        display: flex;
+      }
+      .menu {
+        position: relative;
+      }
+    }
     section {
       padding: 24px 16px;
     }
@@ -54,47 +89,54 @@
       width: 100%;
       height: auto;
     }
-.contact {
-  max-width: 480px;
-  margin: 40px auto;
-  padding: 0 16px;
-}
-.contact h2,
-.contact label {
-  display: block;
-  font-size: 14px;
-  margin-top: 16px;
-  margin-bottom: 4px;
-  color: #fff;
-}
-.contact input,
-.contact textarea {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 10px;
-  font-size: 16px;
-  border: 1px solid #121a4d;
-  border-radius: 6px;
-  font-family: inherit;
-}
-.btn {
-  display: inline-block;
-  margin-top: 20px;
-  background: #24292f;
-  color: #fff;
-  border: none;
-  cursor: pointer;
-  font-size: 16px;
-  padding: 10px 20px;
-  border-radius: 6px;
-}
+    .contact {
+      max-width: 480px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .contact h2,
+    .contact label {
+      display: block;
+      font-size: 14px;
+      margin-top: 16px;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+    .contact h2 {
+      font-size: 24px;
+      margin-top: 0;
+    }
+    .contact input,
+    .contact textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #121a4d;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #24292f;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      padding: 10px 20px;
+      border-radius: 6px;
+    }
   </style>
 </head>
 <body>
   <div class="menu">
-    <a href="index.html">Home</a>
-    <a href="collection.html">Collection</a>
-    <a href="contact.html">Contact</a>
+    <button class="hamburger" onclick="document.querySelector('.menu-links').classList.toggle('open')">☰</button>
+    <div class="menu-links">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="contact.html">Contact</a>
+    </div>
     <form action="https://www.google.com/search" method="GET" role="search">
       <input type="hidden" name="as_sitesearch" value="my-first-project.abraham-apricot.workers.dev">
       <input type="search" name="q" placeholder="Search..." aria-label="Search site content" required>
@@ -121,51 +163,5 @@
       <button class="btn" type="submit">Send</button>
     </form>
   </section>
-</body>
-  <div class="menu">
-  <button class="hamburger" onclick="document.querySelector('.menu-links').classList.toggle('open')">☰</button>
-  <div class="menu-links">
-    <a href="index.html">Home</a>
-    <a href="collection.html">Collection</a>
-    <a href="contact.html">Contact</a>
-  </div>
-
-  <style>
-    .hamburger {
-  display: none;
-  background: none;
-  border: none;
-  color: #fff;
-  font-size: 24px;
-  cursor: pointer;
-  margin-left: auto;
-}
-.menu-links {
-  display: flex;
-  gap: 4px;
-  align-items: center;
-}
-@media (max-width: 700px) {
-  .hamburger {
-    display: block;
-  }
-  .menu-links {
-    display: none;
-    position: absolute;
-    top: 56px;
-    right: 0;
-    left: 0;
-    flex-direction: column;
-    background: #121a4d;
-    padding: 8px 16px;
-  }
-  .menu-links.open {
-    display: flex;
-  }
-  .menu {
-    position: relative;
-  }
-}
-  </style>
 </body>
 </html>
